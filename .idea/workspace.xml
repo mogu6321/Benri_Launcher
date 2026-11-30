@@ -1,0 +1,273 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ArtifactsWorkspaceSettings">
+    <artifacts-to-build>
+      <artifact name="Benri_Launcher.main:jar" />
+    </artifacts-to-build>
+  </component>
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="2f366105-88b5-4219-a600-3ea8c1591fd2" name="変更" comment="Initial Commit" />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="ExternalProjectsData">
+    <projectState path="$PROJECT_DIR$">
+      <ProjectState />
+    </projectState>
+  </component>
+  <component name="ExternalProjectsManager">
+    <system id="GRADLE">
+      <state>
+        <task path="$PROJECT_DIR$">
+          <activation />
+        </task>
+        <projects_view>
+          <tree_state>
+            <expand>
+              <path>
+                <item name="" type="6a2764b6:ExternalProjectsStructure$RootNode" />
+                <item name="Benri_Launcher" type="f1a62948:ProjectNode" />
+              </path>
+              <path>
+                <item name="" type="6a2764b6:ExternalProjectsStructure$RootNode" />
+                <item name="Benri_Launcher" type="f1a62948:ProjectNode" />
+                <item name="Tasks" type="e4a08cd1:TasksNode" />
+              </path>
+              <path>
+                <item name="" type="6a2764b6:ExternalProjectsStructure$RootNode" />
+                <item name="Benri_Launcher" type="f1a62948:ProjectNode" />
+                <item name="Tasks" type="e4a08cd1:TasksNode" />
+                <item name="application" type="c8890929:TasksNode$1" />
+              </path>
+              <path>
+                <item name="" type="6a2764b6:ExternalProjectsStructure$RootNode" />
+                <item name="Benri_Launcher" type="f1a62948:ProjectNode" />
+                <item name="Tasks" type="e4a08cd1:TasksNode" />
+                <item name="build" type="c8890929:TasksNode$1" />
+              </path>
+              <path>
+                <item name="" type="6a2764b6:ExternalProjectsStructure$RootNode" />
+                <item name="Benri_Launcher" type="f1a62948:ProjectNode" />
+                <item name="Tasks" type="e4a08cd1:TasksNode" />
+                <item name="build setup" type="c8890929:TasksNode$1" />
+              </path>
+              <path>
+                <item name="" type="6a2764b6:ExternalProjectsStructure$RootNode" />
+                <item name="Benri_Launcher" type="f1a62948:ProjectNode" />
+                <item name="Tasks" type="e4a08cd1:TasksNode" />
+                <item name="help" type="c8890929:TasksNode$1" />
+              </path>
+              <path>
+                <item name="" type="6a2764b6:ExternalProjectsStructure$RootNode" />
+                <item name="Benri_Launcher" type="f1a62948:ProjectNode" />
+                <item name="Tasks" type="e4a08cd1:TasksNode" />
+                <item name="other" type="c8890929:TasksNode$1" />
+              </path>
+              <path>
+                <item name="" type="6a2764b6:ExternalProjectsStructure$RootNode" />
+                <item name="Benri_Launcher" type="f1a62948:ProjectNode" />
+                <item name="Dependencies" type="6de06a37:ExternalSystemViewDefaultContributor$MyDependenciesNode" />
+              </path>
+            </expand>
+            <select />
+          </tree_state>
+        </projects_view>
+      </state>
+    </system>
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="FxmlFile" />
+        <option value="Exception" />
+        <option value="Class" />
+        <option value="module-info" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;mogu6321&quot;
+  }
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/mogu6321/Benri_Launcher.git&quot;,
+    &quot;accountId&quot;: &quot;0a18b913-d97d-4010-8962-9f781109576b&quot;
+  }
+}</component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.0" />
+      <entry key="S2" value="1.0000008456124774" />
+      <entry key="S5" value="1.0037232469575212" />
+      <entry key="S10" value="1.061935265019526" />
+      <entry key="S30" value="1.618453696238163" />
+      <entry key="S60" value="2.662719776092326" />
+      <entry key="M2" value="4.32159416289263" />
+      <entry key="M5" value="8.345290458702074" />
+      <entry key="M10" value="15.800027497016263" />
+      <entry key="M15" value="24.32832620034369" />
+      <entry key="M30" value="50.28992922957107" />
+      <entry key="H1" value="91.0718301232988" />
+      <entry key="H2" value="150.80920149176242" />
+      <entry key="H4" value="233.46197525048132" />
+      <entry key="D1" value="411.64383575705335" />
+      <entry key="W1" value="465.0756259195649" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="1.2299959782638357E-56" />
+      <entry key="MS500" value="7.996893668272295E-12" />
+      <entry key="S2" value="0.002693952208637677" />
+      <entry key="S5" value="0.1450731056136284" />
+      <entry key="S10" value="0.5920451935498161" />
+      <entry key="S30" value="1.9076377959557194" />
+      <entry key="S60" value="3.340509313014069" />
+      <entry key="M2" value="5.532247323248125" />
+      <entry key="M5" value="10.86987044948557" />
+      <entry key="M10" value="19.052816660226686" />
+      <entry key="M15" value="26.827828074980008" />
+      <entry key="M30" value="47.86089579193953" />
+      <entry key="H1" value="79.66729823760365" />
+      <entry key="H2" value="125.72876937027806" />
+      <entry key="H4" value="188.2476637038379" />
+      <entry key="D1" value="320.44519979942436" />
+      <entry key="W1" value="359.7181828190202" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="0.8408964152537145" />
+      <entry key="MS500" value="0.9659363289264707" />
+      <entry key="S2" value="0.9929227207409747" />
+      <entry key="S5" value="1.1135636842615797" />
+      <entry key="S10" value="1.5788421869639617" />
+      <entry key="S30" value="3.4322573446080265" />
+      <entry key="S60" value="5.910664618797001" />
+      <entry key="M2" value="9.77257851065911" />
+      <entry key="M5" value="19.148155502298287" />
+      <entry key="M10" value="34.790238699039605" />
+      <entry key="M15" value="51.092990689197606" />
+      <entry key="M30" value="98.08721050411641" />
+      <entry key="H1" value="170.68299143463307" />
+      <entry key="H2" value="276.4930820845745" />
+      <entry key="H4" value="421.6761946533376" />
+      <entry key="D1" value="732.0797027201791" />
+      <entry key="W1" value="824.7923185762539" />
+    </decayedShown>
+  </component>
+  <component name="ProblemsViewState">
+    <option name="selectedTabId" value="CurrentFile" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 1,
+  &quot;fromUser&quot;: false
+}</component>
+  <component name="ProjectId" id="3MgDFW7LN6LgGuSoqnsj75w9MLh" />
+  <component name="ProjectViewState">
+    <option name="showLibraryContents" value="true" />
+    <option name="showScratchesAndConsoles" value="false" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ASKED_SHARE_PROJECT_CONFIGURATION_FILES": "true",
+    "Gradle.Benri_Launcher [:com.mogu.benri.BL_Window.main()].executor": "Run",
+    "Gradle.Benri_Launcher [:com.mogu.benri.BL_window.main()].executor": "Run",
+    "Gradle.Benri_Launcher [:com.mogu.benri.FileDropRichInputApp.main()].executor": "Run",
+    "Gradle.Benri_Launcher [:com.mogu.benri.Main.main()].executor": "Run",
+    "Gradle.Benri_Launcher [clean jlink].executor": "Run",
+    "Gradle.Benri_Launcher [run].executor": "Run",
+    "Gradle.Benri_Launcher のビルド.executor": "Run",
+    "JAR アプリケーション.Benri_Launcher.main.jar.executor": "Run",
+    "JAR アプリケーション.Benri_Launcher_main.jar.executor": "Run",
+    "JAR アプリケーション.unnamed.jar.executor": "Run",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "SHARE_PROJECT_CONFIGURATION_FILES": "true",
+    "SearchEverywhere.PersistedScope.SymbolSearchEverywhereContributor": "すべての場所",
+    "codeWithMe.voiceChat.enabledByDefault": "false",
+    "deletionFromPopupRequiresConfirmation": "false",
+    "git-widget-placeholder": "master",
+    "ignore.virus.scanning.warn.message": "true",
+    "kotlin-language-version-configured": "true",
+    "last.edited.regexp": "vscode -a -b -c -d -[-a -b -c -asda] -[-3 -32 -d]",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.jshint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.jshint": "",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "project.structure.last.edited": "アーティファクト",
+    "project.structure.proportion": "0.15",
+    "project.structure.side.proportion": "0.20423183",
+    "settings.editor.selected.configurable": "project.propVCSSupport.DirectoryMappings"
+  }
+}]]></component>
+  <component name="RecentsManager">
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="C:\Users\HARUTO\Desktop\プログラミング\java\Benri_Launcher\src\main\resources" />
+    </key>
+  </component>
+  <component name="RunAnythingCache">
+    <option name="myCommands">
+      <command value="gradle clean jlink" />
+    </option>
+  </component>
+  <component name="RunManager">
+    <configuration name="Main" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="com.mogu.benri.Main" />
+      <module name="Benri_Launcher.main" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.mogu.benri.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="アプリケーション.Main" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-30f59d01ecdd-ac68fc9d2b05-intellij.indexing.shared.core-IU-263.7307.353" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="デフォルトタスク">
+      <changelist id="2f366105-88b5-4219-a600-3ea8c1591fd2" name="変更" comment="" />
+      <created>1795763221676</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1795763221676</updated>
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="VcsManagerConfiguration">
+    <ignored-roots>
+      <path value="$PROJECT_DIR$" />
+    </ignored-roots>
+    <MESSAGE value="Initial Commit" />
+    <option name="LAST_COMMIT_MESSAGE" value="Initial Commit" />
+  </component>
+</project>
