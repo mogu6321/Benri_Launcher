@@ -20,7 +20,7 @@ public class BL_Window extends Application {
 
         stage.setResizable(false);
         stage.setScene(scene);
-        stage.setTitle("test");
+        stage.setTitle("Benri_Launcher");
         stage.show();
         stage.setY(Screen.getPrimary().getBounds().getHeight() / 2 - 300);
     }

@@ -9,7 +9,9 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="2f366105-88b5-4219-a600-3ea8c1591fd2" name="変更" comment="Initial Commit" />
+    <list default="true" id="2f366105-88b5-4219-a600-3ea8c1591fd2" name="変更" comment="Initial Commit">
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/mogu/benri/BL_Window.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/mogu/benri/BL_Window.java" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -262,6 +264,17 @@
   </component>
   <component name="TypeScriptGeneratedFilesManager">
     <option name="version" value="3" />
+  </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State />
+          </value>
+        </entry>
+      </map>
+    </option>
   </component>
   <component name="VcsManagerConfiguration">
     <ignored-roots>
